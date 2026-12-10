@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from 'next';
 import '../styles/index.css';
 import { LanguageProvider } from '@/context/LanguageContext';
 import SplashScreen from '@/components/SplashScreen';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -39,6 +40,7 @@ export default function RootLayout({
       <body>
         <SplashScreen />
         <LanguageProvider>{children}</LanguageProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
