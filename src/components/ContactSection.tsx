@@ -154,8 +154,7 @@ export default function ContactSection() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="SARL MEDIFEED Location"
-            /> 
+                title="SARL MEDIFEED Location"/> 
           </div>
         </div>
       </div>
