@@ -147,7 +147,7 @@ export default function ContactSection() {
                     {contact.form.submit}
                   </button>
                 </form>
-              <div/> 
+              <div> 
              )}
           </div>
         </div>
