@@ -148,10 +148,7 @@ export default function ContactSection() {
                   </button>
                 </form>
               </div> 
-      <div className="w-full h-[320px] mt-6 rounded-xl overflow-hidden border border-gray-200 shadow-sm">
-                  <button type="submit" className="w-full bg-primary hover:bg-primary-dark text-white font-body font-600 text-sm py-3.5 rounded-btn transition-all duration-300 hover:shadow-green hover:-translate-y-0.5">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.093633265956!2d5.7836567749511625!3d36.76832116949722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f25fc1a261d9d1%3A0x59d640b24f49527c!2sSARL%20MEDIFEED!5e0!3m2!1sfr!2sdz!4v1797107980024!5m2!1sfr!2sdz" className="w-full h-full border-0"allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="SARL MEDIFEED Location"
-           )}
+            )}
           </div>
         </div>
       </div>
