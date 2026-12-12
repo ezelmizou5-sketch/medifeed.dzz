@@ -29,19 +29,19 @@ export const translations = {
         {
           tagline: 'MEDIFEED',
           heading: 'Spécialiste en Nutrition Avicole et Animale',
-          description: "Optimisez le taux de ponte, stimulez la croissance de vos poulets de chair et décuplez la rentabilité de votre exploitation à l'aide de programmes nutritionnels scientifiquement prouvés.",
+          description: "Optimisez la production laitière, stimulez la croissance de vos bovins d'engraissement et décuplez la rentabilité de votre élevage à l'aide de programmes nutritionnels scientifiquement prouvés.",
           ctaText: 'Explorer Notre Gamme',
         },
         {
           tagline: 'MEDIFEED',
           heading: "Une Approche Globale de la Nutrition Animale",
-          description: "De l'aviculture laitière aux bovins laitiers, nos gammes haut de gamme sont élaborées pour concilier performance accrue et épanouissement de votre cheptel.",
+          description: "Du poulet de chair à la poule pondeuse, nos gammes haut de gamme sont formulées pour concilier performance zootechnique et bien-être de votre élevage.",
           ctaText: 'Voir Nos Produits',
         },
         {
           tagline: 'MEDIFEED',
           heading: 'Une Alimentation Supérieure pour des Performances Pérennes',
-          description: "Conçus à partir de composants rigoureusement triés et de procédés technologiques avancés afin de garantir la vitalité et la productivité de votre élevage.",
+          description: "Des ingrédients sélectionnés et une technologie avancée pour maximiser la productivité de votre élevage.",
           ctaText: 'En Apprendre Davantage',
         },
       ],
