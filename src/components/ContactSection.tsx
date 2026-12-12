@@ -147,7 +147,7 @@ export default function ContactSection() {
                     {contact.form.submit}
                   </button>
                 </form>
-              </div>
+              </div><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.093633265956!2d5.7836567749511625!3d36.76832116949722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f25fc1a261d9d1%3A0x59d640b24f49527c!2sSARL%20MEDIFEED!5e0!3m2!1sfr!2sdz!4v1797107980024!5m2!1sfr!2sdz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             )}
           </div>
         </div>
