@@ -63,7 +63,7 @@ export default function Footer() {
             <div className="w-6 h-0.5 bg-primary mb-5" />
             <ul className="space-y-2">
               {[
-              { name: 'POULET DE CHAIR', slug: 'medibloir' },
+              { name: 'POULET DE CHAIR', slug: 'medibroil' },
               { name: 'POULE PONDEUSE', slug: 'medilayer' },
               { name: 'DINDE', slug: 'mediturkey' },
               { name: "BOVIN D'ENGRAISSEMENT", slug: 'medibeef' },
